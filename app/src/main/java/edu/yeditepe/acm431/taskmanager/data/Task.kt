@@ -8,4 +8,6 @@ data class Task(
     val title: String,
     val description: String,
     val isCompleted: Boolean = false
-)
+) {
+    constructor(id: Int, isCompleted: Boolean) : this()
+}
